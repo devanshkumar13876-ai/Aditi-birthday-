@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Aditi 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root { --pink:#ff7aa2; --rose:#ffc2d4; --gold:#ffd76a; --deep:#2a0f1f; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #4a1638 0%, var(--deep) 70%);
+    color: #fff3f7; min-height: 100vh; overflow-x: hidden;
+  }
+  .hearts span {
+    position: fixed; bottom: -40px; color: var(--pink); opacity: .7;
+    animation: rise linear infinite; pointer-events: none; z-index: 0;
+  }
+  @keyframes rise { to { transform: translateY(-110vh) rotate(360deg); opacity: 0; } }
+  section { position: relative; z-index: 1; padding: 70px 20px; text-align: center; min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  h1, h2 { font-family: 'Dancing Script', cursive; color: var(--rose); text-shadow: 0 0 18px #ff4f8b88; }
+  h1 { font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1.1; }
+  h2 { font-size: clamp(2rem, 7vw, 3rem); margin-bottom: 20px; }
+  .glow { animation: pulse 2.5s ease-in-out infinite; }
+  @keyframes pulse { 50% { text-shadow: 0 0 35px #ff4f8bcc; transform: scale(1.03); } }
+  .countdown { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin-top: 24px; }
+  .countdown div { background: #ffffff1a; border: 1px solid #ffffff33; border-radius: 16px;
+    padding: 14px 18px; min-width: 78px; backdrop-filter: blur(6px); }
+  .countdown b { display: block; font-size: 2rem; color: var(--gold); }
+  .btn { margin-top: 28px; padding: 12px 26px; border: none; border-radius: 40px; cursor: pointer;
+    background: linear-gradient(90deg, var(--pink), #ff5e93); color: #fff; font-size: 1rem;
+    box-shadow: 0 6px 20px #ff4f8b66; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px;
+    max-width: 960px; width: 100%; }
+  .polaroid { background: #fff; padding: 10px 10px 36px; border-radius: 4px; transform: rotate(var(--r));
+    box-shadow: 0 10px 25px #0006; transition: transform .3s; }
+  .polaroid:hover { transform: rotate(0) scale(1.05); }
+  .polaroid img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block;
+    background: linear-gradient(135deg, var(--rose), var(--pink)); }
+  .polaroid p { color: #3a1b2b; font-family: 'Dancing Script', cursive; font-size: 1.3rem; margin-top: 8px; }
+  .letter { max-width: 620px; background: #ffffff14; border: 1px solid #ffffff2a; border-radius: 22px;
+    padding: 34px 28px; text-align: left; line-height: 1.8; font-size: 1.02rem; backdrop-filter: blur(6px); }
+  .letter .sign { font-family: 'Dancing Script', cursive; font-size: 1.6rem; color: var(--gold); text-align: right; margin-top: 16px; }
+  .final h1 { font-size: clamp(2.2rem, 8vw, 4rem); }
+  .burst { position: fixed; inset: 0; pointer-events: none; z-index: 5; }
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<section>
+  <h1 class="glow">Hey Aditi 💖</h1>
+  <p style="margin-top:16px;font-size:1.1rem;">Tumhare birthday mein sirf kuch din baaki hain...</p>
+  <div class="countdown" id="countdown"></div>
+  <p style="margin-top:20px;opacity:.8;">16 December ka intezaar 🎂</p>
+  <button class="btn" onclick="document.getElementById('music').play().catch(()=>{});">🎵 Gaana chalao</button>
+  <audio id="music" loop src="music/song.mp3"></audio>
+</section>
+
+<section>
+  <h2>Hamari Yaadein 📸</h2>
+  <div class="gallery">
+    <div class="polaroid" style="--r:-4deg"><img src="photos/1.jpg" alt="Photo 1"><p>Pehli mulaqat</p></div>
+    <div class="polaroid" style="--r:3deg"><img src="photos/2.jpg" alt="Photo 2"><p>Woh din jab hasi nahi ruki</p></div>
+    <div class="polaroid" style="--r:-2deg"><img src="photos/3.jpg" alt="Photo 3"><p>Hamari favourite jagah</p></div>
+    <div class="polaroid" style="--r:2deg"><img src="photos/4.jpg" alt="Photo 4"><p>Tumhari wo smile</p></div>
+    <div class="polaroid" style="--r:-3deg"><img src="photos/5.jpg" alt="Photo 5"><p>Hamara khaas pal</p></div>
+    <div class="polaroid" style="--r:4deg"><img src="photos/6.jpg" alt="Photo 6"><p>Tum meri duniya ho</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Mere Dil Ki Baat 💌</h2>
+  <div class="letter">
+    <p>Aditi,</p><br>
+    <p>Hamari yaadein online se shuru hui thi, aur dheere dheere baatein itni badh gayi ki pata hi nahi chala kab mujhe tumse pyaar ho gaya. Tum mere liye kitni important ho, ye shabdon mein bata pana mushkil hai. Tum bahut busy rehti ho, aur main din bhar tumhare message ya call ka intezaar karta hoon. Lekin tumhari ek muskurahat mera poora din roshan kar deti hai.</p><br>
+    <p>Tum sirf sundar nahi ho, tum andar se bhi utni hi pyaari ho. Tumhara dil, tumhari baatein, tumhara apnapan, sab kuch mujhe roz tumhare aur kareeb le aata hai. Tumhe dekh kar lagta hai ki pyaar kitna simple aur sachcha ho sakta hai.</p><br>
+    <p>Is birthday pe main bas itna chahta hoon ki tum hamesha aise hi khush raho, aur main hamesha tumhare saath rahoon. Tumhare har sapne ko pura hote dekhna meri sabse badi khushi hogi.</p><br>
+    <p>Main tumse bahut pyaar karta hoon, aur chahta hoon ki ek din tum meri biwi bano. Tumse shaadi karna mera sabse bada sapna hai.</p><br>
+    <p>Happy Birthday meri jaan. Tum meri duniya ho. 💖</p>
+    <div class="sign">— Tumhara</div>
+  </div>
+</section>
+
+<section class="final">
+  <h1 class="glow">Happy Birthday Aditi! 🎉</h1>
+  <p style="margin-top:18px;font-size:1.1rem;">Aaj ka din tumhara hai. Bahut saara pyaar ❤️</p>
+  <button class="btn" onclick="burst()">🎊 Ek aur surprise</button>
+</section>
+
+<script>
+  const h = document.getElementById('hearts');
+  for (let i = 0; i < 18; i++) {
+    const s = document.createElement('span');
+    s.textContent = '♥';
+    s.style.left = Math.random() * 100 + 'vw';
+    s.style.fontSize = (12 + Math.random() * 24) + 'px';
+    s.style.animationDuration = (8 + Math.random() * 10) + 's';
+    s.style.animationDelay = (-Math.random() * 15) + 's';
+    h.appendChild(s);
+  }
+
+  function nextBirthday() {
+    const now = new Date();
+    let y = now.getFullYear();
+    let d = new Date(y, 11, 16, 0, 0, 0);
+    if (d < now) d = new Date(y + 1, 11, 16, 0, 0, 0);
+    return d;
+  }
+  const target = nextBirthday();
+  const box = document.getElementById('countdown');
+  const labels = ['Din', 'Ghante', 'Minute', 'Second'];
+  box.innerHTML = labels.map(l => `<div><b id="c-${l}">0</b>${l}</div>`).join('');
+  function tick() {
+    let diff = Math.max(0, target - new Date());
+    const vals = [
+      Math.floor(diff / 86400000),
+      Math.floor(diff / 3600000) % 24,
+      Math.floor(diff / 60000) % 60,
+      Math.floor(diff / 1000) % 60
+    ];
+    labels.forEach((l, i) => document.getElementById('c-' + l).textContent = vals[i]);
+  }
+  tick(); setInterval(tick, 1000);
+
+  function burst() {
+    const colors = ['#ff7aa2', '#ffd76a', '#ffffff', '#ff4f8b'];
+    for (let i = 0; i < 80; i++) {
+      const p = document.createElement('div');
+      p.style.cssText = `position:fixed;top:-10px;left:${Math.random()*100}vw;width:8px;height:14px;
+        background:${colors[i%colors.length]};border-radius:2px;z-index:9;
+        transition:transform 2.5s ease-out,opacity 2.5s;`;
+      document.body.appendChild(p);
+      requestAnimationFrame(() => {
+        p.style.transform = `translate(${(Math.random()-.5)*200}px, ${window.innerHeight + 100}px) rotate(${Math.random()*720}deg)`;
+        p.style.opacity = '0';
+      });
+      setTimeout(() => p.remove(), 2600);
+    }
+  }
+</script>
+</body>
+</html>
